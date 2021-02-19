@@ -1,5 +1,5 @@
 ## このアプリについて
-[Renamer](https://apps.apple.com)は一括でファイル名を変更できるアプリです。  
+[Renamer](https://apps.apple.com)はファイル名を一括変更できるアプリです。  
 
 ## ページ一覧
 * [[よくある質問]]  
